@@ -1,0 +1,6 @@
+{
+  "webhook_url": "<WEBHOOK_URL>",
+  "headers": {
+    "Authorization": "<AUTH_HEADER_VALUE>"
+  }
+}
